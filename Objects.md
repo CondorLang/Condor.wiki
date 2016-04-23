@@ -16,3 +16,11 @@ object Fruit{
 }
 
 ```
+
+# Extending an Object
+Extending an object is quite simple, prepend a ```$``` to the object name.
+```go
+object $Fruit{
+   string property;
+}
+```
