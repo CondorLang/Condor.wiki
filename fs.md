@@ -1,6 +1,3 @@
-# Purpose
-Console is used to access the command line.
-
 # Supported Operations
  - [fs](#fs)
    - [readFile [Function]](#readFile)
