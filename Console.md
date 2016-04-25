@@ -25,7 +25,7 @@ Console.write("This is a test");
 Receiving input from the command line. Return type ```string```
 ##### Example
 ```go
-Console.write("This is a test");
+Console.get("What is your name ?");
 ```
 
 <a name="print" />
