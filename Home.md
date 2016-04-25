@@ -5,6 +5,7 @@
 
 # Import Modules
  - [Console](https://github.com/chaseWillden/CobraLang/wiki/Console)
+ - [fs](https://github.com/chaseWillden/CobraLang/wiki/fs)
 
 # Developers
 [Contributing](https://github.com/chaseWillden/CobraLang/wiki/Contributing) - A guide to contributing
