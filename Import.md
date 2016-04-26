@@ -1,5 +1,5 @@
 # Syntax
-An internal module may be imported into the code.
+An internal module may be imported into the code. All imports must be declared at the beginning of the file. 
 ```go
 import "string"
 ```
