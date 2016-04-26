@@ -12,3 +12,9 @@ import {
    "console"
 }
 ```
+
+or
+
+```go
+import "string", "fs", "console"
+```
