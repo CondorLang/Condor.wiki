@@ -3,31 +3,31 @@ Clock is used to track the time it took to complete operations.
 
 # Supported Operations
  - [Clock](#Clock)
-   - [Start [Function]](#Start)
-   - [Stop [Function]](#Stop)
-   - [GetDuration [Function]](#getDuration)
+   - [start [Function]](#Start)
+   - [stop [Function]](#Stop)
+   - [getDuration [Function]](#getDuration)
 
 <a name="Clock" />
 ### Console
 The base object for tracking track the time it took to complete operations.
 
 <a name="Start" />
-#### Start [Function]
+#### start [Function]
 Starting the internal clock
 ##### Example
 ```go
 Clock clock = new Clock();
-clock.Start();
+clock.start();
 ```
 
 <a name="Stop" />
-#### Stop [Function]
+#### stop [Function]
 Stopping the internal clock
 ##### Example
 ```go
 Clock clock = new Clock();
-clock.Start();
-clock.Stop();
+clock.start();
+clock.stop();
 ```
 
 <a name="getDuration" />
@@ -36,7 +36,7 @@ Get the duration of the time between the start and the stop. Return type is a do
 ##### Example
 ```go
 Clock clock = new Clock();
-clock.Start();
-clock.Stop();
-double duration = clock.GetDuration();
+clock.start();
+clock.stop();
+double duration = clock.getDuration();
 ```
