@@ -11,5 +11,5 @@
  - [Date](https://github.com/chaseWillden/CobraLang/wiki/Date)
 
 # Developers
-[Contributing](https://github.com/chaseWillden/CobraLang/wiki/Contributing) - A guide to contributing
-[Building](https://github.com/chaseWillden/CobraLang/wiki/Building) - A guide to building CobraLang from code
+ - [Contributing](https://github.com/chaseWillden/CobraLang/wiki/Contributing) - A guide to contributing
+ - [Building](https://github.com/chaseWillden/CobraLang/wiki/Building) - A guide to building CobraLang from code
