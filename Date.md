@@ -6,8 +6,9 @@ Date is use to get the current date as well as any date passed through.
    - [getYear [Function]](#getYear)
    - [getMonth [Function]](#getMonth)
    - [getDay [Function]](#getDay)
-   - [getDay [Function]](#getDay)
-   - [getDay [Function]](#getDay)
+   - [getHours [Function]](#getHours)
+   - [getMinutes [Function]](#getMinutes)
+   - [getSeconds [Function]](#getSeconds)
 
 <a name="Date" />
 ### Date [Function]
@@ -42,4 +43,31 @@ Get the numeric day from the date object.
 ```go
 Date date = new Date();
 int day = date.getDay();
+```
+
+<a name="getHours" />
+#### getHours [Function]
+Get the numeric hour from the date object.
+##### Example
+```go
+Date date = new Date();
+int hour = date.getHours();
+```
+
+<a name="getMinutes" />
+#### getMinutes [Function]
+Get the numeric minutes from the date object.
+##### Example
+```go
+Date date = new Date();
+int minutes = date.getMinutes();
+```
+
+<a name="getSeconds" />
+#### getSeconds [Function]
+Get the numeric seconds from the date object.
+##### Example
+```go
+Date date = new Date();
+int seconds = date.getSeconds();
 ```
