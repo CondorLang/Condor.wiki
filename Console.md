@@ -7,6 +7,7 @@ Console is used to access the command line.
    - [get [Function]](#get)
  - [print [Function]](#print)
  - [println [Function]](#println)
+ - [readln [Function]](#readln)
 
 <a name="Console" />
 ### Console
@@ -42,4 +43,12 @@ Outputting text to the command line and appending a ```\n``` to the end of the s
 ##### Example
 ```go
 println("This is a test");
+```
+
+<a name="readln" />
+### readln [Function]
+Receiving input from the command line. Return type ```string```
+##### Example
+```go
+readln(">> ");
 ```
