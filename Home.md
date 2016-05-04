@@ -8,6 +8,7 @@
  - [fs](https://github.com/chaseWillden/CobraLang/wiki/fs)
  - [App](https://github.com/chaseWillden/CobraLang/wiki/App)
  - [Clock](https://github.com/chaseWillden/CobraLang/wiki/Clock)
+ - [Date](https://github.com/chaseWillden/CobraLang/wiki/Date)
 
 # Developers
 [Contributing](https://github.com/chaseWillden/CobraLang/wiki/Contributing) - A guide to contributing
