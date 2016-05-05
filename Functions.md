@@ -41,3 +41,12 @@ func test(){
    return test1();
 }
 ```
+
+# Default Arguments
+Functions may have default arguments.
+```go
+func defaultArgs(int a = 10){
+   println(a);
+}
+defaultArgs();
+```
