@@ -3,6 +3,7 @@
    - [readFile [Function]](#readFile)
    - [writeFile [Function]](#writeFile)
    - [fileExists [Function]](#fileExists)
+   - [removeFile [Function]](#removeFile)
 
 <a name="fs" />
 ### fs
@@ -30,4 +31,12 @@ Checks to see if a file exists.
 ##### Example
 ```go
 bool exists = fs.fileExists("readme.md");
+```
+
+<a name="removeFile" />
+#### removeFile [Function] \(string path)
+Removes a file, returns true if it actually is removed.
+##### Example
+```go
+bool removed = fs.removeFile("text.txt");
 ```
