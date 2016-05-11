@@ -4,6 +4,8 @@
    - [writeFile [Function]](#writeFile)
    - [fileExists [Function]](#fileExists)
    - [removeFile [Function]](#removeFile)
+   - [readDir [Function]](#readDir)
+   - [isDir [Function]](#isDir)
 
 <a name="fs" />
 ### fs
@@ -39,4 +41,33 @@ Removes a file, returns true if it actually is removed.
 ##### Example
 ```go
 bool removed = fs.removeFile("text.txt");
+```
+
+<a name="readDir" />
+#### readDir [Function] \(string path, bool recursive)
+Reads a director and returns an array of strings. If recursive, it will return a larger array of strings.
+##### Example
+```go
+import "fs", "console", "array"
+var dir = fs.readDir("./", true);
+
+for (int i = 0; i < arylen(dir); i++){
+   println(dir[i]);
+}
+```
+
+<a name="isDir" />
+#### isDir [Function] \(string path)
+Returns true if the path is a directory.
+##### Example
+```go
+import "console", "fs", "array"
+
+var dir = fs.readDir("./", true);
+
+for (int i = 0; i < arylen(dir); i++){
+   if (fs.isDir(dir[i])){
+      println(dir[i]);
+   }
+}
 ```
