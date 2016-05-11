@@ -1,15 +1,15 @@
 # The Basics
- - [Objects](https://github.com/chaseWillden/StoneLang/wiki/Objects)
- - [Functions](https://github.com/chaseWillden/StoneLang/wiki/Functions)
- - [Import](https://github.com/chaseWillden/StoneLang/wiki/Import)
+ - [Objects](https://github.com/StoneLang/Stone/wiki/Objects)
+ - [Functions](https://github.com/StoneLang/Stone/wiki/Functions)
+ - [Import](https://github.com/StoneLang/Stone/wiki/Import)
 
 # Import Modules
- - [Console](https://github.com/chaseWillden/StoneLang/wiki/Console)
- - [fs](https://github.com/chaseWillden/StoneLang/wiki/fs)
- - [App](https://github.com/chaseWillden/StoneLang/wiki/App)
- - [Clock](https://github.com/chaseWillden/StoneLang/wiki/Clock)
- - [Date](https://github.com/chaseWillden/StoneLang/wiki/Date)
+ - [Console](https://github.com/StoneLang/Stone/wiki/Console)
+ - [fs](https://github.com/StoneLang/Stone/wiki/fs)
+ - [App](https://github.com/StoneLang/Stone/wiki/App)
+ - [Clock](https://github.com/StoneLang/Stone/wiki/Clock)
+ - [Date](https://github.com/StoneLang/Stone/wiki/Date)
 
 # Developers
- - [Contributing](https://github.com/chaseWillden/StoneLang/wiki/Contributing) - A guide to contributing
- - [Building](https://github.com/chaseWillden/StoneLang/wiki/Building) - A guide to building StoneLang from code
+ - [Contributing](https://github.com/StoneLang/Stone/wiki/Contributing) - A guide to contributing
+ - [Building](https://github.com/StoneLang/Stone/wiki/Building) - A guide to building StoneLang from code
