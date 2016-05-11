@@ -1,14 +1,14 @@
 # Ways of contributing
 There are a few ways to contributing:
 
-1. Generating pull requests for the CobraLang c++ code
+1. Generating pull requests for the StoneLang c++ code
 2. Creating documentation and updating the wiki
 3. Creating libraries. People like interfacing with libraries instead of creating them from scratch
 4. Submit an Issue for a feature request or an issue
 5. Adding comments in the code
 
 # Folder Structure
-If you would like to contribute to the CobraLang project, pull requests are always welcome. The folder structure goes as follows:
+If you would like to contribute to the StoneLang project, pull requests are always welcome. The folder structure goes as follows:
  - **src** (source code)
   - **ast** (abstract syntax tree related files)
   - **error** (error files)
