@@ -12,4 +12,4 @@
 
 # Developers
  - [Contributing](https://github.com/CondorLang/Condor/wiki/Contributing) - A guide to contributing
- - [Building](https://github.com/CondorLang/Condor/wiki/Building) - A guide to building StoneLang from code
+ - [Building](https://github.com/CondorLang/Condor/wiki/Building) - A guide to building Condor from code
