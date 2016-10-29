@@ -5,7 +5,7 @@ For the first initial download, you'll need to run, make clean to ensure that al
 Building should be fairly easy. Required programs:
  - gcc
 
-For building the StoneLang .a library
+For building the CondorLang .a library
 ```
 make all
 ```
