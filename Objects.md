@@ -1,5 +1,5 @@
 # Helpful Information
-CobraLang uses the LazyParsing ([JIT](https://en.wikipedia.org/wiki/Just-in-time_compilation)) method. A body scope "{}" won't be compiled and analyzed until it is used.
+CondorLang uses the LazyParsing ([JIT](https://en.wikipedia.org/wiki/Just-in-time_compilation)) method. A body scope "{}" won't be compiled and analyzed until it is used.
 
 # Basic Syntax
 ```go
