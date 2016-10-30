@@ -1,6 +1,6 @@
 Building Instructions
 ---------------------
-For the first initial download, you'll need to run, make clean to ensure that all the *.d files are removed.
+For the first initial download, you'll need to run, ```make clean``` to ensure that all the *.d files are removed.
 
 Building should be fairly easy. Required programs:
  - gcc
