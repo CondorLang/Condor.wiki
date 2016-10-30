@@ -1,31 +1,9 @@
-Building Instructions
----------------------
-For the first initial download, you'll need to run, ```make clean``` to ensure that all the *.d files are removed.
+# Building Instructions
+CondorLang uses CMake to generate the Makefiles. The following commands build the project.
+## Build
+* ```make build``` - Builds the Condor program
+* ```make clean``` - Cleans all the object files
 
-Building should be fairly easy. Required programs:
- - gcc
-
-For building the CondorLang .a library
-```
-make all
-```
-To build all and compile the main.cc found in test/main.cc
-```
-make || make mt
-```
-To build and play around with the language in the shell
-```
-make shell
-```
-To build and perform a memory test, requires [valgrind](http://valgrind.org/) to be installed
-```
-make mem
-```
-To clean all object files
-```
-make clean
-```
-To debug using terminal, requires [gdb](https://www.gnu.org/software/gdb/) to be installed
-```
-make d
-```
+# Running CondorLang
+The run CondorLang, use the following commands.
+```./build/condor [file]```
