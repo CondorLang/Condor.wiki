@@ -7,6 +7,9 @@ There are a few ways to contributing:
 4. Submit an Issue for a feature request or an issue
 5. Adding comments in the code
 
+# Pushing Code
+When pushing code, use the version utility found in ```utils/version.py```. Running the file will increment the BUG version. Argument ```-a``` increments MAJOR version. ```-i``` MINOR version.
+
 # Folder Structure
 If you would like to contribute to the CondorLang project, pull requests are always welcome. The folder structure goes as follows:
  - **src** (source code)
